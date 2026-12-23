@@ -8,5 +8,4 @@ Aquí están los instaladores de **EDITAFACIL**, el editor de vídeo sencillo y 
 2. Si Windows dice «Windows protegió su PC», pulsa «Más información» y después «Ejecutar de todas formas».
 3. Pulsa «Instalar». No hacen falta permisos de administrador.
 
-- **Usarlo sin instalar nada:** https://amlapasion.github.io/editafacil/
 - **Todas las versiones:** [Releases](https://github.com/amlapasion/editafacil-descargas/releases)
