@@ -10,4 +10,3 @@ Aquí están los instaladores de **EDITAFACIL**, el editor de vídeo sencillo y 
 
 - **Usarlo sin instalar nada:** https://amlapasion.github.io/editafacil/
 - **Todas las versiones:** [Releases](https://github.com/amlapasion/editafacil-descargas/releases)
-- **Código del programa:** [amlapasion/editafacil](https://github.com/amlapasion/editafacil)
